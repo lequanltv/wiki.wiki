@@ -1,3 +1,7 @@
-# Cau lenh truy van csdl
-### $cond["where"]= array("parent"=>array('$exists'=> false));
-> tìm nhưng bản ghi không có trường "parent"
+# Câu lệnh truy vấn CSDL
+
+### Tìm nhưng bản ghi không có trường "parent"
+
+> $cond["where"]= array("parent"=>array('**$exists**'=> false));
+
+
