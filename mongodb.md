@@ -1,20 +1,20 @@
-# Mongodb component
+### Mongodb component
 
-### Export MongoDB
+**Export MongoDB**
 
 > mongorestore  mongodump  --db vocab
 
-### Import MongoDB
+**Import MongoDB**
 
 > mongorestore  --db vocab dump/vocab
 
 
-# Câu lệnh truy vấn CSDL
+### Câu lệnh truy vấn CSDL
 
-### Tìm nhưng bản ghi không có trường "parent"
+**Tìm nhưng bản ghi không có trường "parent"**
 
 > $cond["where"]= array("parent"=>array('**$exists**'=> false));
 
-### $in
+**$in**
 
 > $cond["where"]= array("parent"=>array('**$in**'=> arrId));
