@@ -17,6 +17,8 @@
 
 Things to know when developing with VietEd
 
+---------------------------------------------------------------------------------------------------------
+
 # **1. Basic Linux commands**
    - ENV bắt đầu bằng $ : $HOME, $PATH 
    - rm files (*) -rf (Recursive, Force)
