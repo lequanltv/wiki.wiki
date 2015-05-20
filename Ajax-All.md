@@ -28,3 +28,43 @@ jquery-ajax-load
 			`}`
 		 `}`
 		`});`
+
+ajax-load-more
+
+`<script>
+var call_load = true;
+var limit = 5;
+var page = 2;
+var course = "<?php echo $course['id']?>";
+var pos = 0;
+$(document).ready(function(){
+    $(window).scroll(function(){
+    	var topic_last = $( ".item-topic:last" );
+    	var offset = topic_last.position();
+    	if((offset.top - $(window).scrollTop()) < 800 && call_load && $(window).scrollTop() > pos){
+        	pos = $(window).scrollTop();
+    		call_load = false;
+    		$.ajax(
+    	    {
+				url : '/site/load-more-topic',
+				type: "GET",
+				data : {'limit':limit,'page':page,'course':course},
+				success: function(data, textStatus, jqXHR) 
+				{
+					$("#list-topic .panel-body").append('<div class="loading-topic">loading...</div>');
+					setTimeout(function(){
+						$("#list-topic .panel-body").append(data);
+						page ++;
+						call_load = true
+						$('.loading-topic').hide();
+					}, 500);
+				},
+				error: function(jqXHR, textStatus, errorThrown) 
+				{
+					console.log("error");
+				}
+			});		
+        }
+    });
+});
+</script>`
