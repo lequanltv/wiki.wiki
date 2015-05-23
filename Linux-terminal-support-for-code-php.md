@@ -1,3 +1,6 @@
+**open progoram**
+
+> sudo [program] eg: sudo eclipse  
 
 **install deb linux**
 
