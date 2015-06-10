@@ -4,9 +4,9 @@
 
 **install deb linux**
 
-> cap quyen truy cap file 
+**cap quyen truy cap file** 
 
-**sudo chmod 777 /var/www/vocab/logs/log.txt
+>sudo chmod 777 /var/www/vocab/logs/log.txt
 
 > sudo dpkg -i cd /home/pc-mobiway/Desktop/opera-stable_29.0.1795.47_amd64.deb 
 
