@@ -4,11 +4,11 @@
 
 **install deb linux**
 
+> sudo dpkg -i cd /home/pc-mobiway/Desktop/opera-stable_29.0.1795.47_amd64.deb 
+
 **cap quyen truy cap file** 
 
 >sudo chmod 777 /var/www/vocab/logs/log.txt
-
-> sudo dpkg -i cd /home/pc-mobiway/Desktop/opera-stable_29.0.1795.47_amd64.deb 
 
 **apache2**
 
@@ -297,6 +297,5 @@ type commands
 #10 . Install PhpFirebug & Firebug (FireFox)
 Download http://www.firephp.org/DownloadRelease/FirePHPLibrary-FirePHPCore-0.3.2
 copy forder 'FirePHPCore' to '/var/www/fun/library'
-
 
 
